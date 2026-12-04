@@ -13,7 +13,44 @@ Pages preview URL.
 
 ---
 
-## Status — start here (updated 2026-11-25, session 17)
+## Status — start here (updated 2026-12-04, session 18)
+
+**Session 18: the daughter's composite is ordered.** This is session 15's proposed session A
+item ("order the daughter's composite"), and it is the Founding Families sample. No `src/`
+edits.
+
+- **The layout was locked by Brandon.** Three frames of Savanah (Hurst United #13): the large
+  pointing portrait `DSC_3075` in the background, the kick `DSC_2483` as the main figure in
+  front (not mirrored), and the charge `DSC_0918` small at the lower right. The layout is
+  centered and in black and white, used only to show placement. The working files live
+  outside the repo in `OneDrive\BG Photography\Value Creation\Soccer\Sav Composite\`: the
+  `mockups\` folder holds the PSD and JPG iterations, and the `Fiverr\` folder holds what was
+  sent to the vendor (`layout-reference.jpg`, the three source JPGs, and `fiverr-message.md`).
+- **The brief to the designer:** use Jack's style. The designer is free to add or remove
+  color, especially red, for balance. Text is "Savanah" in script, "GARNER" vertical, and
+  "HURST UNITED // #13". **Removing the stick-on tattoos on both arms in DSC_0918 is
+  critical.** The hair edges need to be re-masked. Delivery is 4800×6000 px, which prints at
+  16×20 at 300 dpi.
+- **Fiverr order FO21C426ABF86.** It went to seller **suphajar**, Standard package, $20
+  ($26.62 paid). Brandon submitted the requirements himself, and it is now in progress. The
+  first draft is **due 2026-12-05, about 1 PM Central**. Still unconfirmed: whether suphajar
+  is the designer who made Jack's composite. Brandon had looked for "Properdose", but the
+  September orders went to suphajar, dizzybeast and renato22.
+- **Check the draft in this order:** (1) the tattoos are removed, (2) the hair edges are
+  clean, (3) the file is 4800×6000, (4) the text is spelled right, (5) the placement matches
+  the layout. **Print risk:** `DSC_2483` is the lowest-resolution source, and it is now the
+  large figure. Look at it at 100% before accepting.
+- **This covers session 16 item 5 in part.** It is a second sport (soccer), and the mockup
+  iterations are raw-to-finished material for the rebuild.
+- **Git correction to session 17 below:** `origin/main` and `founding-families` are at the
+  same commit (`2bf3b95`). The Founding Families and no-pricing changes are therefore on
+  `main`, which publishes to bgportraits.com.
+
+**First thing next session:** review the suphajar draft against the checklist above, then
+accept it or request a revision. Then get the framing quote and lead time, the long-lead
+item. Session 15's three calls are still open.
+
+## Status (session 17, superseded above)
 
 **Session 17: site revised for Founding Families, all pricing removed. Edited and built
 locally; NOT committed or pushed** (pushing `main` publishes to bgportraits.com). Full
